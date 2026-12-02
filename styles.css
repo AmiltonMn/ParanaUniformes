@@ -52,7 +52,7 @@ a {
 }
 
 .wrap {
-    max-width:1180px;
+    max-width: 70vw;
     margin:0 auto;
     padding:0 32px;
 }
@@ -116,6 +116,7 @@ a {
     display:flex;
     align-items:center;
     gap:12px;
+    margin-right: 12px;
 }
 
 .brand-name {
@@ -1152,4 +1153,13 @@ footer p {
   .brand-name span {
       display:none;
   }
+}
+
+.about-photo {
+    display:block;
+    width:100%;
+    max-width:420px;
+    height:auto;
+    margin-top:32px;
+    border-radius:8px;
 }
