@@ -366,6 +366,24 @@ a {
     padding-bottom:60px;
 }
 
+.hero .btn {
+    background:#F2B844;
+    color:#1A0F0A;
+}
+
+.zap-fixo {
+    position:fixed;
+    right:16px;
+    bottom:16px;
+    z-index:99;
+    padding:14px 20px;
+    border-radius:40px;
+    background:#25D366;
+    color:#0B2E17;
+    font-weight:700;
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
 .garment-block {
     width:100%;
     max-width:340px;
