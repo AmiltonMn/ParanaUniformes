@@ -214,11 +214,6 @@ const SEAL_SVG = '<svg viewBox="0 0 100 100" width="100%" height="100%" aria-hid
 
 // ---------- WhatsApp ----------
 function openWhatsApp(message) {
-
-  if (typeof gtag === "function") {
-    gtag("event", "pedir_orcamento", { origem: el.textContent.trim() });
-  }
-  
   const text = encodeURIComponent(message || "Olá! Vim pelo site da Paraná Uniformes. Gostaria de fazer um orçamento!");
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
   window.open(url, "_blank", "noopener");
@@ -227,6 +222,9 @@ function openWhatsApp(message) {
 document.querySelectorAll(".whatsapp-link").forEach((el) => {
   el.addEventListener("click", (event) => {
     event.preventDefault();
+    if (typeof gtag === "function") {
+      gtag("event", "pedir_orcamento", { origem: el.textContent.trim() });
+    }
     openWhatsApp(el.dataset.whatsappMessage);
     setMenuOpen(false);
   });
