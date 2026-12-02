@@ -52,14 +52,15 @@ a {
 }
 
 .wrap {
-    max-width: 70vw;
+    max-width: 55vw;
     margin:0 auto;
     padding:0 32px;
 }
 
 @media(max-width:640px) {
     .wrap {
-      padding:0 20px;
+        max-width: 100%;
+        padding:0 20px;
     }
 }
 
